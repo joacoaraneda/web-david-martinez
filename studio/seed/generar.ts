@@ -7,8 +7,16 @@ let n = 0;
 const key = () => `k${(n++).toString(36).padStart(4, "0")}`;
 
 type Img = { url: string; alt?: string | null } | null;
+// Las fotos propias (carpeta public/, empiezan con "/") se descargan desde el repo público de GitHub.
+const REPO_PUBLIC = "https://raw.githubusercontent.com/joacoaraneda/web-david-martinez/main/public";
 const img = (i: Img) =>
-  i?.url ? { _type: "image", _sanityAsset: `image@${i.url}?w=2400&q=85&fm=jpg`, alt: i.alt ?? undefined } : undefined;
+  i?.url
+    ? {
+        _type: "image",
+        _sanityAsset: i.url.startsWith("/") ? `image@${REPO_PUBLIC}${i.url}` : `image@${i.url}?w=2400&q=85&fm=jpg`,
+        alt: i.alt ?? undefined,
+      }
+    : undefined;
 
 const items = <T extends object>(arr: T[], _type: string, map: (x: T) => object = (x) => x) =>
   arr.map((x) => ({ _key: key(), _type, ...map(x) }));

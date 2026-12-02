@@ -25,8 +25,12 @@ export async function sanityFetch<T>(query: string): Promise<T | null> {
   }
 }
 
-/** Devuelve la URL de la imagen con el ancho pedido (Sanity y Unsplash aceptan los mismos parámetros). */
+/**
+ * Devuelve la URL de la imagen con el ancho pedido (Sanity y Unsplash aceptan los mismos parámetros).
+ * Las fotos propias de la carpeta public/ (empiezan con "/") se devuelven tal cual: las optimiza next/image.
+ */
 export function imgUrl(url: string, width: number) {
+  if (url.startsWith("/")) return url;
   const sep = url.includes("?") ? "&" : "?";
   return `${url}${sep}w=${width}&auto=format&fit=max&q=80`;
 }
