@@ -58,6 +58,7 @@ export default function HeroSlider({
                 fill
                 priority={i === 0}
                 sizes="100vw"
+                quality={90}
                 className={`object-cover transition-transform duration-[8000ms] ease-out ${visible ? "scale-105" : "scale-100"}`}
               />
             )}
