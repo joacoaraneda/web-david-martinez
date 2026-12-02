@@ -47,29 +47,29 @@ export const sampleInicio: Inicio = {
         url: "/fotos/banner-2-conferencia-hd.jpg",
         alt: "El Dr. David Martínez disertando en el 1st Congress of Yaşargil Microneurosurgery Academy, Estambul",
       },
-      etiqueta: "Tecnología",
-      titulo: "Técnicas mínimamente invasivas",
-      texto: "Menos dolor, menos días de internación y una recuperación más rápida.",
-      botonTexto: "Ver patologías",
-      botonLink: "/especialidades",
+      etiqueta: "Docencia",
+      titulo: "Disertante internacional",
+      texto: "Orador invitado en el congreso de la Yaşargil Microneurosurgery Academy, Estambul 2024.",
+      botonTexto: "Conocer su trayectoria",
+      botonLink: "/sobre-el-dr-martinez",
     },
     {
       imagen: { url: "/fotos/banner-3-microscopio-v2.jpg", alt: "El Dr. David Martínez operando con microscopio quirúrgico" },
       etiqueta: "Turnos",
-      titulo: "Atención cercana y personalizada",
+      titulo: "Microcirugía de cerebro y columna",
       texto: "Consultas en Neuquén. Pedí tu turno por WhatsApp.",
       botonTexto: "Pedir turno",
       botonLink: "/contacto",
     },
   ],
-  introTitulo: "Más de 15 años dedicados a la neurocirugía",
+  introTitulo: "Neurocirugía de cerebro y columna en Neuquén",
   introTexto:
-    "El Dr. David Martínez es médico neurocirujano especializado en patologías de cerebro, columna y nervios periféricos. Acompaña a cada paciente desde la primera consulta hasta su recuperación, con información clara y un plan de tratamiento pensado para su caso.",
+    "El Dr. David Martínez es médico neurocirujano egresado de la Universidad Nacional de Rosario, con fellowships en España y Brasil y formación continua en cirugía de columna y de base de cráneo. Atiende en la Clínica San Agustín de Neuquén.",
   estadisticas: [
-    { numero: "+15", etiqueta: "Años de experiencia" },
-    { numero: "+2.000", etiqueta: "Cirugías realizadas" },
-    { numero: "+30", etiqueta: "Publicaciones científicas" },
-    { numero: "3", etiqueta: "Centros de atención" },
+    { numero: "500", etiqueta: "Procedimientos desde 2023" },
+    { numero: "3", etiqueta: "Fellowships internacionales" },
+    { numero: "6", etiqueta: "Países de formación en el exterior" },
+    { numero: "+4", etiqueta: "Congresos como disertante" },
   ],
   ctaTitulo: "¿Necesitás una consulta?",
   ctaTexto: "Escribinos por WhatsApp y te respondemos a la brevedad para coordinar tu turno.",
@@ -82,11 +82,11 @@ export const sampleSobreMi: SobreMi = {
     "Soy médico neurocirujano, egresado de la Universidad Nacional de Rosario. Me formé en el Hospital de Emergencias Clemente Álvarez de Rosario y completé fellowships en España y Brasil. Actualmente atiendo en la Clínica San Agustín de Neuquén.",
   biografia: `Soy médico egresado de la Universidad Nacional de Rosario (UNR). Hice la residencia en Neurocirugía en el Hospital de Emergencias Clemente Álvarez de Rosario, donde también fui jefe e instructor de residentes.
 
-Completé fellowships en el Hospital Príncipe de España (actual Hospital Universitario de Bellvitge) y en el Hospital Universitario Vall d'Hebron, en Barcelona, y en el Hospital SARAH de Brasilia. Además, hice cursos de perfeccionamiento en Estados Unidos (Las Vegas y Clínica Mayo de Jacksonville), España, Dinamarca y Portugal.
+Completé fellowships en el Hospital Príncipe de España (actual Hospital Universitario de Bellvitge) y en el Hospital Universitario Vall d'Hebron, en Barcelona, y en el Hospital SARAH de Brasilia. Además, hice cursos de perfeccionamiento en Estados Unidos (Las Vegas y Clínica Mayo de Jacksonville), España, Dinamarca, Portugal, Brasil y Chile, con foco en la cirugía de columna y de base de cráneo.
 
 Mi experiencia profesional incluye el cargo de neurocirujano de planta a cargo del Servicio de Neurocirugía del Hospital Castro Rendón de Neuquén, y el trabajo en el Policlínico Neuquén, CEMIC, Clínica Pasteur, Clínica San Lucas, Policlínico Modelo, ADOS y Clínica Juan XXIII.
 
-Fui disertante en congresos y jornadas en Argentina, Chile y Estambul (Turquía). Actualmente atiendo en la Clínica San Agustín de Neuquén.`,
+Fui disertante en congresos y jornadas en Argentina, Chile y Estambul (Turquía), entre ellos el 1st Congress of Yaşargil Microneurosurgery Academy (2024) y el Congreso Argentino de Neurocirugía (2024). Soy especialista en Neurocirugía con la certificación revalidada por el Ministerio de Salud de la Provincia del Neuquén y actualmente atiendo en la Clínica San Agustín de Neuquén.`,
   video: null,
   formacion: [
     { periodo: null, titulo: "Médico", institucion: "Universidad Nacional de Rosario (UNR)" },
@@ -100,62 +100,148 @@ Fui disertante en congresos y jornadas en Argentina, Chile y Estambul (Turquía)
     },
     { periodo: "Fellowship", titulo: "Hospital Universitario Vall d'Hebron", institucion: "Barcelona, España" },
     { periodo: "Fellowship", titulo: "Hospital SARAH", institucion: "Brasilia, Brasil" },
+    {
+      periodo: "2019 · Curso de perfeccionamiento",
+      titulo: "Skull Base and Aneurysms Rhoton Course: abordajes endoscópicos y microquirúrgicos",
+      institucion: "Clínica Mayo, Jacksonville, EE. UU.",
+    },
+    {
+      periodo: "2022 · Curso de perfeccionamiento",
+      titulo: "Copenhagen Skull Base Course",
+      institucion: "Universidad de Copenhague, Dinamarca",
+    },
+    {
+      periodo: "2023 · Curso de perfeccionamiento",
+      titulo: "AO Spine Masters: cirugía compleja de columna",
+      institucion: "Madrid, España",
+    },
+    { periodo: "2025 · Congreso internacional", titulo: "Global Spine Congress", institucion: "Río de Janeiro, Brasil" },
+    {
+      periodo: "2025 · Curso de perfeccionamiento",
+      titulo: "AO Spine Masters: columna cervical, controversias y complicaciones",
+      institucion: "Buenos Aires, Argentina",
+    },
+    {
+      periodo: "2026 · Curso de perfeccionamiento",
+      titulo: "AO Spine Masters: trauma de columna",
+      institucion: "Santiago de Chile, Chile",
+    },
     { periodo: "Curso de perfeccionamiento", titulo: "Cursos en laboratorio", institucion: "Las Vegas, EE. UU." },
-    { periodo: "Curso de perfeccionamiento", titulo: "Clínica Mayo", institucion: "Jacksonville, EE. UU." },
     { periodo: "Curso de perfeccionamiento", titulo: "Universidad de Madrid", institucion: "España" },
-    { periodo: "Curso de perfeccionamiento", titulo: "Universidad de Copenhague", institucion: "Dinamarca" },
     { periodo: "Curso de perfeccionamiento", titulo: "Universidad de Lisboa", institucion: "Portugal" },
   ],
-  certificados: [],
+  congresos: [
+    {
+      anio: "2026",
+      evento: "IFNE + GLEN International Congress of Endoscopic and Minimally Invasive Neurosurgery",
+      lugar: "Buenos Aires, Argentina",
+      detalle: "Orador.",
+    },
+    {
+      anio: "2024",
+      evento: "1st Congress of Yaşargil Microneurosurgery Academy",
+      lugar: "Estambul, Turquía",
+      detalle: "Orador invitado en el congreso inaugural de la academia.",
+    },
+    {
+      anio: "2024",
+      evento: "49° Congreso Argentino de Neurocirugía",
+      lugar: "Buenos Aires, Argentina",
+      detalle:
+        "Disertante en las mesas de columna sobre «Chiari 1 e inestabilidad C1-C2» y «Tumores extramedulares espinales: abordajes quirúrgicos», y en el Seminario Avanzado AO Spine sobre patología occípito-cervical.",
+    },
+    {
+      anio: "2022",
+      evento: "IX Congreso Latinoamericano de Neurocirugía Pediátrica (CLANPED)",
+      lugar: null,
+      detalle: "Panelista.",
+    },
+  ],
+  certificados: [
+    {
+      titulo: "Especialista en Neurocirugía",
+      entidad: "Ministerio de Salud de la Provincia del Neuquén (reválida de la especialidad)",
+      anio: "2022",
+      imagen: null,
+    },
+  ],
   lugares: [{ nombre: "Clínica San Agustín", cargo: null, ciudad: "Neuquén", logo: null }],
-  sociedades: [],
+  sociedades: ["Grupo Latinoamericano de Estudios en Neuroendoscopía (GLEN)"],
 };
 
 export const sampleEspecialidades: Especialidades = {
   intro:
-    "Tratamiento integral de las enfermedades del sistema nervioso que requieren evaluación o tratamiento quirúrgico.",
+    "Estas son las patologías que el Dr. Martínez trata con más frecuencia en su práctica quirúrgica, de cerebro y de columna.",
   items: [
-    {
-      nombre: "Tumores cerebrales",
-      descripcion:
-        "Diagnóstico y cirugía de tumores benignos y malignos del cerebro, utilizando neuronavegación y técnicas microquirúrgicas.",
-      imagen: u("photo-1711409645921-ef3db0501f96", "Modelo de cerebro humano"),
-      patologias: ["Meningiomas", "Gliomas", "Tumores de hipófisis", "Metástasis cerebrales"],
-    },
     {
       nombre: "Columna vertebral",
       descripcion:
-        "Tratamiento de hernias de disco, estenosis y lesiones de la columna, priorizando técnicas mínimamente invasivas.",
+        "Cirugía de la columna cervical, dorsal y lumbar: hernias de disco, estrechez del canal, inestabilidad y fracturas, incluidas las artrodesis (fijaciones) y sus revisiones.",
       imagen: u("photo-1631563019676-dade0dbdb8fc", "Resonancia magnética"),
-      patologias: ["Hernia de disco lumbar y cervical", "Estenosis de canal", "Espondilolistesis", "Fracturas vertebrales"],
+      patologias: [
+        "Hernia de disco cervical y lumbar",
+        "Canal lumbar estrecho",
+        "Artrodesis y fijación de columna",
+        "Fracturas de columna y de odontoides",
+        "Infecciones de columna (discitis)",
+        "Bloqueos facetarios para el dolor",
+      ],
     },
     {
-      nombre: "Patología vascular",
-      descripcion:
-        "Evaluación y tratamiento de enfermedades vasculares del cerebro, en conjunto con un equipo multidisciplinario.",
-      imagen: u("photo-1559757148-5c350d0d3c56", "Representación del cerebro"),
-      patologias: ["Aneurismas cerebrales", "Malformaciones arteriovenosas", "Cavernomas"],
+      nombre: "Tumores cerebrales",
+      descripcion: "Cirugía de tumores del cerebro, de la fosa posterior y de la base del cráneo.",
+      imagen: u("photo-1711409645921-ef3db0501f96", "Modelo de cerebro humano"),
+      patologias: [
+        "Tumores cerebrales y metástasis",
+        "Tumores de fosa posterior y del ángulo pontocerebeloso",
+        "Tumores intraventriculares",
+        "Tumores de hipófisis",
+        "Tumores de calota (hueso del cráneo)",
+      ],
     },
     {
-      nombre: "Dolor y cirugía funcional",
-      descripcion:
-        "Opciones quirúrgicas para el dolor crónico y trastornos funcionales que no responden al tratamiento médico.",
-      imagen: u("photo-1644648479153-2a3dbee76212", "Cerebro sobre fondo blanco"),
-      patologias: ["Neuralgia del trigémino", "Dolor lumbar crónico", "Espasticidad"],
+      nombre: "Tumores de la médula espinal",
+      descripcion: "Cirugía de los tumores que crecen dentro o alrededor de la médula espinal y en la columna.",
+      imagen: u("photo-1559757148-5c350d0d3c56", "Representación del sistema nervioso"),
+      patologias: ["Tumores medulares", "Tumores extramedulares espinales", "Metástasis en la columna"],
     },
     {
-      nombre: "Hidrocefalia",
-      descripcion:
-        "Diagnóstico y tratamiento de la acumulación de líquido cefalorraquídeo en niños y adultos.",
+      nombre: "Malformación de Chiari y unión cráneo-cervical",
+      descripcion: "Tratamiento quirúrgico de la zona donde el cráneo se une con la columna cervical.",
       imagen: u("photo-1725399633864-ae5493e9f1bb", "Dibujo anatómico del cerebro"),
-      patologias: ["Hidrocefalia normotensiva del adulto", "Válvulas de derivación", "Endoscopía cerebral"],
+      patologias: [
+        "Síndrome de Chiari (descompresión de fosa posterior)",
+        "Inestabilidad C1-C2",
+        "Invaginación basilar",
+      ],
     },
     {
-      nombre: "Nervios periféricos",
-      descripcion:
-        "Cirugía de compresiones y lesiones de los nervios de brazos y piernas.",
+      nombre: "Base de cráneo y fístulas de líquido cefalorraquídeo",
+      descripcion: "Reparación de pérdidas de líquido cefalorraquídeo y reconstrucción de la base del cráneo.",
+      imagen: u("photo-1644648479153-2a3dbee76212", "Cerebro sobre fondo blanco"),
+      patologias: [
+        "Fístulas de líquido cefalorraquídeo",
+        "Reconstrucción de la base de cráneo anterior",
+        "Tumores de base de cráneo",
+      ],
+    },
+    {
+      nombre: "Neuralgia del trigémino y hemiespasmo facial",
+      descripcion: "Cirugía para el dolor facial intenso y los espasmos involuntarios de la cara.",
       imagen: u("photo-1550831107-1553da8c8464", "Médico con bata"),
-      patologias: ["Síndrome del túnel carpiano", "Compresión del nervio cubital", "Lesiones de plexo braquial"],
+      patologias: ["Neuralgia del trigémino", "Hemiespasmo facial"],
+    },
+    {
+      nombre: "Hidrocefalia y otras patologías cerebrales",
+      descripcion: "Tratamiento de la acumulación de líquido en el cerebro y de otras lesiones que requieren cirugía.",
+      imagen: u("photo-1711409645921-ef3db0501f96", "Modelo de cerebro humano"),
+      patologias: [
+        "Hidrocefalia (válvulas y drenajes)",
+        "Cavernomas",
+        "Quistes aracnoideos",
+        "Hematomas subdurales",
+        "Craneoplastia",
+      ],
     },
   ],
 };

@@ -137,6 +137,7 @@ export const sobreMi = defineType({
   groups: [
     { name: "presentacion", title: "Presentación", default: true },
     { name: "formacion", title: "Formación" },
+    { name: "congresos", title: "Congresos" },
     { name: "credenciales", title: "Certificados" },
     { name: "lugares", title: "Lugares de trabajo" },
   ],
@@ -181,6 +182,37 @@ export const sobreMi = defineType({
             defineField({ name: "institucion", title: "Institución", type: "string" }),
           ],
           preview: { select: { title: "titulo", subtitle: "periodo" } },
+        }),
+      ],
+    }),
+    defineField({
+      name: "congresos",
+      title: "Congresos como disertante",
+      description: "Congresos o jornadas donde usted dio una charla, fue orador o panelista. Arrastrá para cambiar el orden.",
+      type: "array",
+      group: "congresos",
+      of: [
+        defineArrayMember({
+          type: "object",
+          name: "congreso",
+          fields: [
+            defineField({ name: "anio", title: "Año", description: "Ej: 2024", type: "string" }),
+            defineField({
+              name: "evento",
+              title: "Nombre del congreso",
+              type: "string",
+              validation: (r) => r.required().error("Este campo es obligatorio"),
+            }),
+            defineField({ name: "lugar", title: "Ciudad y país", description: "Ej: Estambul, Turquía", type: "string" }),
+            defineField({
+              name: "detalle",
+              title: "Participación",
+              description: "Ej: Orador invitado, o el tema de la charla.",
+              type: "text",
+              rows: 3,
+            }),
+          ],
+          preview: { select: { title: "evento", subtitle: "anio" } },
         }),
       ],
     }),

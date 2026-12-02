@@ -81,6 +81,31 @@ export default async function SobreMiPagina() {
         </section>
       )}
 
+      {/* Congresos como disertante */}
+      {s.congresos.length > 0 && (
+        <section className="border-t border-linea">
+          <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-10 lg:py-28">
+          <Etiqueta>Docencia</Etiqueta>
+          <Titulo className="mt-6">Congresos como disertante</Titulo>
+          <ul className="mt-12 border-t border-linea">
+            {s.congresos.map((cg) => (
+              <li
+                key={`${cg.anio}-${cg.evento}`}
+                className="grid gap-2 border-b border-linea py-7 md:grid-cols-[8rem_1fr] md:gap-10"
+              >
+                <p className="text-2xl font-light text-azul">{cg.anio}</p>
+                <div>
+                  <p className="text-lg font-semibold leading-snug text-tinta">{cg.evento}</p>
+                  {cg.lugar && <p className="mt-1 text-sm font-semibold uppercase tracking-wide text-azul">{cg.lugar}</p>}
+                  {cg.detalle && <p className="mt-3 leading-relaxed">{cg.detalle}</p>}
+                </div>
+              </li>
+            ))}
+          </ul>
+          </div>
+        </section>
+      )}
+
       {/* Certificaciones */}
       {s.certificados.length > 0 && (
         <section className="bg-gris">

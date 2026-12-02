@@ -41,6 +41,8 @@ export type Inicio = {
 export type Formacion = { periodo?: string | null; titulo: string; institucion?: string | null };
 export type Certificado = { titulo: string; entidad?: string | null; anio?: string | null; imagen: Imagen };
 export type LugarTrabajo = { nombre: string; cargo?: string | null; ciudad?: string | null; logo: Imagen };
+/** Congreso o jornada en la que el doctor participó como disertante, orador o panelista */
+export type Congreso = { anio?: string | null; evento: string; lugar?: string | null; detalle?: string | null };
 
 export type SobreMi = {
   foto: Imagen;
@@ -49,6 +51,7 @@ export type SobreMi = {
   biografia: string;
   video?: string | null; // link de YouTube
   formacion: Formacion[];
+  congresos: Congreso[];
   certificados: Certificado[];
   lugares: LugarTrabajo[];
   sociedades: string[];

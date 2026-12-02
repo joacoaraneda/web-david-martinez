@@ -51,6 +51,7 @@ export function getSobreMi(): Promise<SobreMi> {
     `*[_id == "sobreMi"][0]{
       ${img("foto")}, titulo, resumen, biografia, video,
       "formacion": coalesce(formacion[]{periodo, titulo, institucion}, []),
+      "congresos": coalesce(congresos[]{anio, evento, lugar, detalle}, []),
       "certificados": coalesce(certificados[]{titulo, entidad, anio, ${img("imagen")}}, []),
       "lugares": coalesce(lugares[]{nombre, cargo, ciudad, ${img("logo")}}, []),
       "sociedades": coalesce(sociedades, [])
@@ -63,6 +64,7 @@ export function getSobreMi(): Promise<SobreMi> {
       biografia: "",
       video: null,
       formacion: [],
+      congresos: [],
       certificados: [],
       lugares: [],
       sociedades: [],
