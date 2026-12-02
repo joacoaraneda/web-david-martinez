@@ -54,7 +54,7 @@ export const sampleInicio: Inicio = {
       botonLink: "/especialidades",
     },
     {
-      imagen: { url: "/fotos/banner-3-microscopio.jpg", alt: "El Dr. David Martínez operando con microscopio quirúrgico" },
+      imagen: { url: "/fotos/banner-3-microscopio-v2.jpg", alt: "El Dr. David Martínez operando con microscopio quirúrgico" },
       etiqueta: "Turnos",
       titulo: "Atención cercana y personalizada",
       texto: "Consultas en Neuquén. Pedí tu turno por WhatsApp.",
