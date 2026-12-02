@@ -37,7 +37,7 @@ export const sampleInicio: Inicio = {
     {
       imagen: u("photo-1640876777002-badf6aee5bcc", "Equipo quirúrgico durante una cirugía"),
       etiqueta: "Neurocirugía",
-      titulo: "Cirugía de cerebro y columna",
+      titulo: "Doctor David Martínez",
       texto: "Diagnóstico preciso y tratamiento personalizado para cada paciente.",
       botonTexto: "Conocer especialidades",
       botonLink: "/especialidades",
