@@ -5,7 +5,7 @@
 Web para el neurocirujano Dr. David Martínez, hecha por la agencia Oliva Digital. Ver `README.md` para la puesta en marcha.
 
 ## La idea central
-- El doctor es una persona grande y poco tecnológica. **Él mismo edita textos, fotos y videos** desde el panel de Sanity (`studio/`), sin pasar por nosotros.
+- **El doctor edita él mismo textos, fotos y videos** desde el panel de Sanity (`studio/`), sin pasar por nosotros. El panel tiene que ser lo más simple posible.
 - **Los cambios estructurales los hacemos nosotros en el código:** páginas nuevas, secciones nuevas o cambios de diseño. Por eso el panel tiene solo documentos fijos (singletons con ID fijo), y el doctor no puede crear ni borrar secciones.
 - Si se agrega un campo editable: sumarlo al schema (`studio/schemaTypes/documentos.ts`), a la consulta GROQ (`lib/content.ts`), al tipo (`lib/types.ts`) y al contenido de ejemplo (`lib/sample.ts`). Después regenerar el seed (`node studio/seed/generar.ts`) y volver a desplegar el panel (`cd studio && npm run deploy`).
 - Los textos del panel van en español simple y con ayudas (`description`) pensadas para alguien no técnico.
