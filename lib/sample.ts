@@ -76,37 +76,36 @@ export const sampleSobreMi: SobreMi = {
   foto: u("photo-1612349317150-e413f6a5b16d", "Retrato del Dr. David Martínez"),
   titulo: "Sobre el Dr. Martínez",
   resumen:
-    "Neurocirujano formado en la Universidad de Buenos Aires, con especialización en cirugía de base de cráneo y columna mínimamente invasiva.",
-  biografia: `El Dr. David Martínez es médico egresado de la Universidad de Buenos Aires y especialista en Neurocirugía. Realizó su residencia y jefatura de residentes en un hospital de alta complejidad de la Ciudad de Buenos Aires.
+    "Soy médico neurocirujano, egresado de la Universidad Nacional de Rosario. Me formé en el Hospital de Emergencias Clemente Álvarez de Rosario y completé fellowships en España y Brasil. Actualmente atiendo en la Clínica San Agustín de Neuquén.",
+  biografia: `Soy médico egresado de la Universidad Nacional de Rosario (UNR). Hice la residencia en Neurocirugía en el Hospital de Emergencias Clemente Álvarez de Rosario, donde también fui jefe e instructor de residentes.
 
-Continuó su formación con un fellowship en cirugía de base de cráneo y una estadía de perfeccionamiento en cirugía de columna mínimamente invasiva en el exterior.
+Completé fellowships en el Hospital Príncipe de España (actual Hospital Universitario de Bellvitge) y en el Hospital Universitario Vall d'Hebron, en Barcelona, y en el Hospital SARAH de Brasilia. Además, hice cursos de perfeccionamiento en Estados Unidos (Las Vegas y Clínica Mayo de Jacksonville), España, Dinamarca y Portugal.
 
-Actualmente se desempeña como neurocirujano de planta en distintos centros de Buenos Aires y atiende en su consultorio particular. Participa activamente en congresos nacionales e internacionales y es autor de publicaciones científicas.
+Mi experiencia profesional incluye el cargo de neurocirujano de planta a cargo del Servicio de Neurocirugía del Hospital Castro Rendón de Neuquén, y el trabajo en el Policlínico Neuquén, CEMIC, Clínica Pasteur, Clínica San Lucas, Policlínico Modelo, ADOS y Clínica Juan XXIII.
 
-Su principal área de interés es la cirugía de tumores cerebrales, la patología de columna y el tratamiento del dolor, siempre con un enfoque cercano y humano hacia cada paciente y su familia.`,
+Fui disertante en congresos y jornadas en Argentina, Chile y Estambul (Turquía). Actualmente atiendo en la Clínica San Agustín de Neuquén.`,
   video: null,
   formacion: [
-    { periodo: "2002 – 2008", titulo: "Médico", institucion: "Universidad de Buenos Aires" },
-    { periodo: "2009 – 2014", titulo: "Residencia en Neurocirugía", institucion: "Hospital de alta complejidad, CABA" },
-    { periodo: "2014 – 2015", titulo: "Jefe de Residentes de Neurocirugía", institucion: "Hospital de alta complejidad, CABA" },
-    { periodo: "2016", titulo: "Fellowship en Cirugía de Base de Cráneo", institucion: "Centro de referencia internacional" },
-    { periodo: "2018", titulo: "Perfeccionamiento en Cirugía de Columna Mínimamente Invasiva", institucion: "Centro de referencia internacional" },
+    { periodo: null, titulo: "Médico", institucion: "Universidad Nacional de Rosario (UNR)" },
+    { periodo: null, titulo: "Residencia en Neurocirugía", institucion: "Hospital Clemente Álvarez, Rosario" },
+    { periodo: null, titulo: "Jefe de Residentes", institucion: "Hospital Clemente Álvarez, Rosario" },
+    { periodo: null, titulo: "Instructor de Residentes", institucion: "Hospital Clemente Álvarez, Rosario" },
+    {
+      periodo: "Fellowship",
+      titulo: "Hospital Príncipe de España (actual Hospital Universitario de Bellvitge)",
+      institucion: "Barcelona, España",
+    },
+    { periodo: "Fellowship", titulo: "Hospital Universitario Vall d'Hebron", institucion: "Barcelona, España" },
+    { periodo: "Fellowship", titulo: "Hospital SARAH", institucion: "Brasilia, Brasil" },
+    { periodo: "Curso de perfeccionamiento", titulo: "Cursos en laboratorio", institucion: "Las Vegas, EE. UU." },
+    { periodo: "Curso de perfeccionamiento", titulo: "Clínica Mayo", institucion: "Jacksonville, EE. UU." },
+    { periodo: "Curso de perfeccionamiento", titulo: "Universidad de Madrid", institucion: "España" },
+    { periodo: "Curso de perfeccionamiento", titulo: "Universidad de Copenhague", institucion: "Dinamarca" },
+    { periodo: "Curso de perfeccionamiento", titulo: "Universidad de Lisboa", institucion: "Portugal" },
   ],
-  certificados: [
-    { titulo: "Especialista en Neurocirugía", entidad: "Ministerio de Salud de la Nación", anio: "2014", imagen: null },
-    { titulo: "Certificación en Neurocirugía", entidad: "Asociación Argentina de Neurocirugía", anio: "2015", imagen: null },
-    { titulo: "Fellowship en Base de Cráneo", entidad: "Centro de referencia internacional", anio: "2016", imagen: null },
-  ],
-  lugares: [
-    { nombre: "Consultorio particular", cargo: "Consultas y seguimiento", ciudad: "Recoleta, CABA", logo: null },
-    { nombre: "Sanatorio de ejemplo", cargo: "Neurocirujano de planta", ciudad: "CABA", logo: null },
-    { nombre: "Clínica de ejemplo", cargo: "Equipo de Neurocirugía", ciudad: "Zona Norte, GBA", logo: null },
-  ],
-  sociedades: [
-    "Asociación Argentina de Neurocirugía",
-    "Federación Latinoamericana de Sociedades de Neurocirugía",
-    "World Federation of Neurosurgical Societies",
-  ],
+  certificados: [],
+  lugares: [{ nombre: "Clínica San Agustín", cargo: null, ciudad: "Neuquén", logo: null }],
+  sociedades: [],
 };
 
 export const sampleEspecialidades: Especialidades = {
