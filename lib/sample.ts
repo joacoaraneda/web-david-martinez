@@ -35,7 +35,7 @@ export const sampleConfiguracion: Configuracion = {
 export const sampleInicio: Inicio = {
   slides: [
     {
-      imagen: u("photo-1640876777002-badf6aee5bcc", "Equipo quirúrgico durante una cirugía"),
+      imagen: { url: "/fotos/banner-1-quirofano.jpg", alt: "El Dr. David Martínez operando con microscopio en el quirófano" },
       etiqueta: "Neurocirugía",
       titulo: "Doctor David Martínez",
       texto: "Diagnóstico preciso y tratamiento personalizado para cada paciente.",
@@ -43,7 +43,10 @@ export const sampleInicio: Inicio = {
       botonLink: "/especialidades",
     },
     {
-      imagen: u("photo-1631563019676-dade0dbdb8fc", "Imágenes de resonancia magnética de cerebro"),
+      imagen: {
+        url: "/fotos/banner-2-conferencia.jpg",
+        alt: "El Dr. David Martínez disertando en el 1st Congress of Yaşargil Microneurosurgery Academy, Estambul",
+      },
       etiqueta: "Tecnología",
       titulo: "Técnicas mínimamente invasivas",
       texto: "Menos dolor, menos días de internación y una recuperación más rápida.",
@@ -51,7 +54,7 @@ export const sampleInicio: Inicio = {
       botonLink: "/especialidades",
     },
     {
-      imagen: u("photo-1514416309827-bfb0cf433a2d", "Instrumental en el quirófano"),
+      imagen: { url: "/fotos/banner-3-grupo.jpg", alt: "El Dr. David Martínez junto a un equipo de neurocirujanos" },
       etiqueta: "Turnos",
       titulo: "Atención cercana y personalizada",
       texto: "Consultas en Neuquén. Pedí tu turno por WhatsApp.",
