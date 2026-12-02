@@ -100,7 +100,7 @@ export default function HeroSlider({
       })}
 
       {/* Tarjeta fija abajo a la izquierda (referencia Dr. Campero) */}
-      <div className="absolute bottom-0 left-0 z-10 hidden max-w-md rounded-tr-[2.5rem] bg-naranja/75 px-8 py-7 text-white backdrop-blur md:block lg:left-[max(0px,calc((100vw-80rem)/2))]">
+      <div className="absolute bottom-0 left-0 z-10 hidden max-w-md rounded-tr-[2.5rem] bg-naranja/60 px-8 py-7 text-white backdrop-blur md:block lg:left-[max(0px,calc((100vw-80rem)/2))]">
         <p className="text-sm font-semibold uppercase tracking-[0.18em]">{especialidad}</p>
         <span className="my-4 block h-px w-full bg-white/40" aria-hidden />
         <p className="text-[15px] text-white/90">{matriculas}</p>

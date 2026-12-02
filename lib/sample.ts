@@ -37,7 +37,7 @@ export const sampleInicio: Inicio = {
     {
       imagen: { url: "/fotos/banner-1-quirofano-hd.jpg", alt: "El Dr. David Martínez operando con microscopio en el quirófano" },
       etiqueta: "Neurocirugía",
-      titulo: "Doctor David Martínez",
+      titulo: "Dr. David Martínez",
       texto: "Diagnóstico preciso y tratamiento personalizado para cada paciente.",
       botonTexto: "Conocer especialidades",
       botonLink: "/especialidades",
