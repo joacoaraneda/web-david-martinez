@@ -6,7 +6,7 @@
     "dev": "sanity dev",
     "build": "sanity build",
     "deploy": "sanity deploy",
-    "importar-ejemplo": "sanity dataset import seed/contenido-ejemplo.ndjson production --replace"
+    "importar-ejemplo": "sanity dataset import seed/contenido-ejemplo.ndjson --dataset production --replace"
   },
   "overrides": {
     "@sanity/cli": "8.34.0"

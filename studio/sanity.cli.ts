@@ -7,5 +7,5 @@ export default defineCliConfig({
   },
   // Dirección del panel: https://drmartinez.sanity.studio (se puede cambiar al hacer deploy)
   studioHost: "drmartinez",
-  deployment: { autoUpdates: true },
+  deployment: { autoUpdates: true, appId: "mb6o3go96h7u632undnlhxzx" },
 });
