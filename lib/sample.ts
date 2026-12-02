@@ -21,8 +21,8 @@ export const sampleConfiguracion: Configuracion = {
   especialidad: "Neurocirujano",
   frase: "Cirugía de cerebro y columna con la tecnología y el trato humano que cada paciente merece.",
   matriculas: [
-    { tipo: "M.N.", numero: "000000" },
-    { tipo: "M.P.", numero: "000000" },
+    { tipo: "M.P.", numero: "5589" },
+    { tipo: "M.E.", numero: "1414" },
   ],
   whatsapp: "5492996087915",
   telefono: null,
