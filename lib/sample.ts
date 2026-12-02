@@ -73,7 +73,7 @@ export const sampleInicio: Inicio = {
 };
 
 export const sampleSobreMi: SobreMi = {
-  foto: { url: "/fotos/dr-martinez-quirofano.jpg", alt: "El Dr. David Martínez durante una cirugía" },
+  foto: { url: "/fotos/dr-martinez-operando.jpg", alt: "El Dr. David Martínez durante una cirugía" },
   titulo: "Sobre el Dr. Martínez",
   resumen:
     "Soy médico neurocirujano, egresado de la Universidad Nacional de Rosario. Me formé en el Hospital de Emergencias Clemente Álvarez de Rosario y completé fellowships en España y Brasil. Actualmente atiendo en la Clínica San Agustín de Neuquén.",
