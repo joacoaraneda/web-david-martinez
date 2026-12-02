@@ -198,7 +198,7 @@ export const sampleContacto: Contacto = {
     "Para turnos, escribinos por WhatsApp o dejanos tu consulta en el formulario.",
   sedes: [
     {
-      nombre: "Consultorios San Agustín",
+      nombre: "Clínica San Agustín",
       direccion: "Tte. Candelaria 45, Neuquén",
       horarios: null,
       telefono: null,
