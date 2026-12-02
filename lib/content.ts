@@ -39,10 +39,10 @@ export function getInicio(): Promise<Inicio> {
       "slides": coalesce(slides[]{${img("imagen")}, etiqueta, titulo, texto, botonTexto, botonLink}, []),
       introTitulo, introTexto,
       "estadisticas": coalesce(estadisticas[]{numero, etiqueta}, []),
-      ctaTitulo, ctaTexto
+      destacado, ctaTitulo, ctaTexto
     }`,
     sample.sampleInicio,
-    { slides: [], introTitulo: "", introTexto: "", estadisticas: [], ctaTitulo: "¿Necesitás una consulta?", ctaTexto: null },
+    { slides: [], introTitulo: "", introTexto: "", estadisticas: [], destacado: null, ctaTitulo: "¿Necesitás una consulta?", ctaTexto: null },
   );
 }
 

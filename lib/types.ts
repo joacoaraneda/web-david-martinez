@@ -34,6 +34,8 @@ export type Inicio = {
   introTitulo: string;
   introTexto: string;
   estadisticas: Estadistica[];
+  /** Renglón grande debajo de los números. Ej: «17 años de experiencia» */
+  destacado?: string | null;
   ctaTitulo: string;
   ctaTexto?: string | null;
 };

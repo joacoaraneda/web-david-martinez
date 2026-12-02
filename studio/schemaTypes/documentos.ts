@@ -124,6 +124,13 @@ export const inicio = defineType({
         }),
       ],
     }),
+    defineField({
+      name: "destacado",
+      title: "Frase destacada debajo de los números",
+      description: "Un renglón en letra grande. Ej: «17 años de experiencia». Si lo deja vacío, no se muestra.",
+      type: "string",
+      group: "textos",
+    }),
     defineField({ name: "ctaTitulo", title: "Título del recuadro azul final", type: "string", group: "textos" }),
     defineField({ name: "ctaTexto", title: "Texto del recuadro azul final", type: "text", rows: 2, group: "textos" }),
   ],

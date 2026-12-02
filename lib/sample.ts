@@ -66,11 +66,12 @@ export const sampleInicio: Inicio = {
   introTexto:
     "El Dr. David Martínez es médico neurocirujano egresado de la Universidad Nacional de Rosario, con fellowships en España y Brasil y formación continua en cirugía de columna y de base de cráneo. Atiende en la Clínica San Agustín de Neuquén.",
   estadisticas: [
-    { numero: "500", etiqueta: "Procedimientos desde 2023" },
+    { numero: "+500", etiqueta: "Procedimientos en los últimos 3 años" },
     { numero: "3", etiqueta: "Fellowships internacionales" },
     { numero: "6", etiqueta: "Países de formación en el exterior" },
     { numero: "+4", etiqueta: "Congresos como disertante" },
   ],
+  destacado: "17 años de experiencia",
   ctaTitulo: "¿Necesitás una consulta?",
   ctaTexto: "Escribinos por WhatsApp y te respondemos a la brevedad para coordinar tu turno.",
 };

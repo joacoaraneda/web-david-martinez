@@ -57,6 +57,13 @@ export default async function Inicio() {
               </div>
             ))}
           </dl>
+          {inicio.destacado && (
+            <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+              <p className="border-t border-linea py-12 text-center text-4xl font-light uppercase leading-tight text-azul sm:text-5xl lg:text-6xl">
+                {inicio.destacado}
+              </p>
+            </div>
+          )}
         </section>
       )}
 
