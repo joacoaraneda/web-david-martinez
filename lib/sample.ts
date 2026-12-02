@@ -24,10 +24,10 @@ export const sampleConfiguracion: Configuracion = {
     { tipo: "M.N.", numero: "000000" },
     { tipo: "M.P.", numero: "000000" },
   ],
-  whatsapp: "5491100000000",
-  telefono: "+54 9 11 0000-0000",
-  email: "consultas@drdavidmartinez.com.ar",
-  instagram: "https://instagram.com/",
+  whatsapp: "5492996087915",
+  telefono: null,
+  email: null,
+  instagram: null,
   linkedin: null,
   youtube: null,
 };
@@ -54,7 +54,7 @@ export const sampleInicio: Inicio = {
       imagen: u("photo-1514416309827-bfb0cf433a2d", "Instrumental en el quirófano"),
       etiqueta: "Turnos",
       titulo: "Atención cercana y personalizada",
-      texto: "Consultas en Buenos Aires. Pedí tu turno por WhatsApp.",
+      texto: "Consultas en Neuquén. Pedí tu turno por WhatsApp.",
       botonTexto: "Pedir turno",
       botonLink: "/contacto",
     },
@@ -195,28 +195,14 @@ export const samplePreguntas: Preguntas = {
 
 export const sampleContacto: Contacto = {
   intro:
-    "Elegí el lugar de atención que te quede más cómodo. Para turnos, escribinos por WhatsApp o dejanos tu consulta en el formulario.",
+    "Para turnos, escribinos por WhatsApp o dejanos tu consulta en el formulario.",
   sedes: [
     {
-      nombre: "Consultorio Recoleta",
-      direccion: "Av. Ejemplo 1234, Recoleta, CABA",
-      horarios: "Lunes y miércoles de 14 a 19 h",
-      telefono: "+54 9 11 0000-0000",
-      mapaUrl: "https://maps.google.com/?q=Recoleta,+Buenos+Aires",
-    },
-    {
-      nombre: "Sanatorio de ejemplo",
-      direccion: "Calle Ejemplo 567, CABA",
-      horarios: "Martes y jueves de 9 a 13 h",
+      nombre: "Consultorios San Agustín",
+      direccion: "Tte. Candelaria 45, Neuquén",
+      horarios: null,
       telefono: null,
-      mapaUrl: "https://maps.google.com/?q=Buenos+Aires",
-    },
-    {
-      nombre: "Clínica de ejemplo",
-      direccion: "Av. Ejemplo 890, Zona Norte, GBA",
-      horarios: "Viernes de 10 a 15 h",
-      telefono: null,
-      mapaUrl: "https://maps.google.com/?q=Vicente+Lopez,+Buenos+Aires",
+      mapaUrl: "https://maps.google.com/?q=Teniente+Candelaria+45,+Neuquén",
     },
   ],
 };
