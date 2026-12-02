@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-azul: #1b4b9b;
+  --color-azul-oscuro: #10306b;
+  --color-celeste: #8db0e0;
+  --color-celeste-claro: #e8eef8;
+  --color-gris: #f2f3f5;
+  --color-linea: #dfe2e7;
+  --color-tinta: #1d2330;
+  --color-texto: #4a5162;
+  --color-whatsapp: #25d366;
+
+  --font-sans: var(--font-quicksand), system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-texto);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Línea de degradé azul debajo del encabezado (referencia Hospital Alemán) */
+.barra-degrade {
+  background: linear-gradient(90deg, var(--color-azul) 0%, var(--color-celeste) 55%, rgba(255, 255, 255, 0) 100%);
+}
+
+/* Acordeón de preguntas: ocultar el triángulo por defecto */
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

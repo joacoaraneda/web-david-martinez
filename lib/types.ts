@@ -1,0 +1,77 @@
+// Forma del contenido que llega desde Sanity (o del contenido de ejemplo).
+// Cada tipo corresponde a un documento fijo del panel de edición (ver /studio/schemaTypes).
+
+export type Imagen = { url: string; alt?: string | null } | null;
+
+export type Matricula = { tipo: string; numero: string };
+
+export type Configuracion = {
+  nombre: string;
+  especialidad: string;
+  frase?: string | null;
+  matriculas: Matricula[];
+  whatsapp: string; // solo números, con código de país. Ej: 5491112345678
+  telefono?: string | null;
+  email?: string | null;
+  instagram?: string | null;
+  linkedin?: string | null;
+  youtube?: string | null;
+};
+
+export type Slide = {
+  imagen: Imagen;
+  etiqueta?: string | null;
+  titulo: string;
+  texto?: string | null;
+  botonTexto?: string | null;
+  botonLink?: string | null;
+};
+
+export type Estadistica = { numero: string; etiqueta: string };
+
+export type Inicio = {
+  slides: Slide[];
+  introTitulo: string;
+  introTexto: string;
+  estadisticas: Estadistica[];
+  ctaTitulo: string;
+  ctaTexto?: string | null;
+};
+
+export type Formacion = { periodo?: string | null; titulo: string; institucion?: string | null };
+export type Certificado = { titulo: string; entidad?: string | null; anio?: string | null; imagen: Imagen };
+export type LugarTrabajo = { nombre: string; cargo?: string | null; ciudad?: string | null; logo: Imagen };
+
+export type SobreMi = {
+  foto: Imagen;
+  titulo: string;
+  resumen: string;
+  biografia: string;
+  video?: string | null; // link de YouTube
+  formacion: Formacion[];
+  certificados: Certificado[];
+  lugares: LugarTrabajo[];
+  sociedades: string[];
+};
+
+export type Especialidad = {
+  nombre: string;
+  descripcion: string;
+  imagen: Imagen;
+  patologias: string[];
+};
+
+export type Especialidades = { intro: string; items: Especialidad[] };
+
+export type Pregunta = { pregunta: string; respuesta: string };
+export type Preguntas = { intro: string; items: Pregunta[] };
+
+export type Sede = {
+  nombre: string;
+  direccion: string;
+  horarios?: string | null;
+  telefono?: string | null;
+  mapaUrl?: string | null;
+};
+
+export type Contacto = { intro: string; sedes: Sede[] };
