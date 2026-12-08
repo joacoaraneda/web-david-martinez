@@ -42,6 +42,7 @@ export default function HeroSlider({
       {slides.map((s, i) => {
         const visible = i === actual;
         const externo = s.botonLink?.startsWith("http");
+        const derecha = Boolean(s.textoDerecha);
         return (
           <div
             key={i}
@@ -59,11 +60,15 @@ export default function HeroSlider({
                 priority={i === 0}
                 sizes="100vw"
                 quality={90}
-                className={`object-cover transition-transform duration-[8000ms] ease-out ${visible ? "scale-105" : "scale-100"}`}
+                className={`object-cover transition-transform duration-[8000ms] ease-out ${derecha ? "object-left" : ""} ${visible ? "scale-105" : "scale-100"}`}
               />
             )}
-            <div className="absolute inset-0 bg-gradient-to-r from-azul-oscuro/85 via-azul-oscuro/45 to-transparent" />
-            <div className="relative mx-auto flex h-full max-w-7xl flex-col justify-center px-4 pb-24 sm:px-6 lg:px-10">
+            <div
+              className={`absolute inset-0 from-azul-oscuro/85 via-azul-oscuro/45 to-transparent ${derecha ? "bg-gradient-to-l" : "bg-gradient-to-r"}`}
+            />
+            <div
+              className={`relative mx-auto flex h-full max-w-7xl flex-col justify-center px-4 pb-24 sm:px-6 lg:px-10 ${derecha ? "items-end text-right" : ""}`}
+            >
               {s.etiqueta && (
                 <p className="text-sm font-semibold uppercase tracking-[0.2em] text-celeste">{s.etiqueta}</p>
               )}

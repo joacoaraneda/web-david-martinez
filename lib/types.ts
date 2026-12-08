@@ -25,6 +25,8 @@ export type Slide = {
   texto?: string | null;
   botonTexto?: string | null;
   botonLink?: string | null;
+  /** Pone el texto a la derecha, para fotos con la persona a la izquierda */
+  textoDerecha?: boolean | null;
 };
 
 export type Estadistica = { numero: string; etiqueta: string };

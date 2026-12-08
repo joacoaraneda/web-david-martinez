@@ -54,12 +54,13 @@ export const sampleInicio: Inicio = {
       botonLink: "/sobre-el-dr-martinez",
     },
     {
-      imagen: { url: "/fotos/banner-3-microscopio-v2.jpg", alt: "El Dr. David Martínez operando con microscopio quirúrgico" },
+      imagen: { url: "/fotos/banner-3-microscopio-v3.jpg", alt: "El Dr. David Martínez operando con microscopio quirúrgico" },
       etiqueta: "Turnos",
       titulo: "Microcirugía de cerebro y columna",
       texto: "Consultas en Neuquén. Pedí tu turno por WhatsApp.",
       botonTexto: "Pedir turno",
       botonLink: "/contacto",
+      textoDerecha: true,
     },
   ],
   introTitulo: "Neurocirugía de cerebro y columna en Neuquén",
@@ -71,7 +72,7 @@ export const sampleInicio: Inicio = {
     { numero: "6", etiqueta: "Países de formación en el exterior" },
     { numero: "+4", etiqueta: "Congresos como disertante" },
   ],
-  destacado: "17 años de experiencia",
+  destacado: "30 años de experiencia",
   ctaTitulo: "¿Necesitás una consulta?",
   ctaTexto: "Escribinos por WhatsApp y te respondemos a la brevedad para coordinar tu turno.",
 };
@@ -273,7 +274,7 @@ export const samplePreguntas: Preguntas = {
     {
       pregunta: "¿Cuánto dura la recuperación después de una cirugía?",
       respuesta:
-        "Depende del tipo de cirugía. Con técnicas mínimamente invasivas, muchos pacientes reciben el alta en 24 a 48 horas. En la consulta te explicamos los tiempos para tu caso.",
+        "Depende del tipo de cirugía. Con técnicas mínimamente invasivas en cirugías de columna, recibís el alta en 48 horas.",
     },
     {
       pregunta: "¿Hace consultas de segunda opinión?",

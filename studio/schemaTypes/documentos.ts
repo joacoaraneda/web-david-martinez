@@ -87,6 +87,13 @@ export const inicio = defineType({
             defineField({ name: "texto", title: "Texto", type: "text", rows: 2 }),
             defineField({ name: "botonTexto", title: "Texto del botón", type: "string" }),
             defineField({
+              name: "textoDerecha",
+              title: "Poner el texto a la derecha",
+              description: "Actívelo si la persona de la foto está a la izquierda, para que el texto no la tape.",
+              type: "boolean",
+              initialValue: false,
+            }),
+            defineField({
               name: "botonLink",
               title: "A dónde lleva el botón",
               type: "string",

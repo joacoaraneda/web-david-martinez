@@ -36,7 +36,7 @@ export function getConfiguracion(): Promise<Configuracion> {
 export function getInicio(): Promise<Inicio> {
   return load(
     `*[_id == "inicio"][0]{
-      "slides": coalesce(slides[]{${img("imagen")}, etiqueta, titulo, texto, botonTexto, botonLink}, []),
+      "slides": coalesce(slides[]{${img("imagen")}, etiqueta, titulo, texto, botonTexto, botonLink, textoDerecha}, []),
       introTitulo, introTexto,
       "estadisticas": coalesce(estadisticas[]{numero, etiqueta}, []),
       destacado, ctaTitulo, ctaTexto
