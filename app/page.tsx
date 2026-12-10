@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import HeroSlider from "@/components/HeroSlider";
+import { Notas } from "@/components/Notas";
 import { LugaresTrabajo, Matriculas } from "@/components/Credenciales";
 import { BotonContorno, Etiqueta, FilaLink, Titulo } from "@/components/ui";
 import { Mas, WhatsApp } from "@/components/icons";
@@ -66,6 +67,9 @@ export default async function Inicio() {
           )}
         </section>
       )}
+
+      {/* Notas de prensa */}
+      <Notas notas={inicio.notas} />
 
       {/* Especialidades */}
       {esp.items.length > 0 && (

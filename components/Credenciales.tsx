@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { imgUrl } from "@/lib/sanity";
-import type { Certificado, LugarTrabajo, Matricula } from "@/lib/types";
+import type { LugarTrabajo, Matricula } from "@/lib/types";
 import { Birrete, Certificado as IconoCert, Hospital } from "./icons";
 
 export function Matriculas({ matriculas }: { matriculas: Matricula[] }) {
@@ -40,38 +40,6 @@ export function LugaresTrabajo({ lugares }: { lugares: LugarTrabajo[] }) {
             {l.cargo && <span className="block text-[15px]">{l.cargo}</span>}
             {l.ciudad && <span className="block text-sm text-azul">{l.ciudad}</span>}
           </span>
-        </li>
-      ))}
-    </ul>
-  );
-}
-
-export function Certificados({ certificados }: { certificados: Certificado[] }) {
-  if (!certificados.length) return null;
-  return (
-    <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      {certificados.map((c) => (
-        <li key={c.titulo} className="overflow-hidden rounded-2xl border border-linea bg-white">
-          {c.imagen?.url ? (
-            <div className="relative aspect-[4/3] bg-gris">
-              <Image
-                src={imgUrl(c.imagen.url, 800)}
-                alt={c.imagen.alt || c.titulo}
-                fill
-                sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                className="object-contain p-4"
-              />
-            </div>
-          ) : (
-            <div className="grid aspect-[4/3] place-items-center bg-gradient-to-br from-celeste-claro to-white text-azul">
-              <IconoCert className="size-14 stroke-1" />
-            </div>
-          )}
-          <div className="p-6">
-            {c.anio && <p className="text-sm font-semibold text-azul">{c.anio}</p>}
-            <p className="mt-1 text-lg font-semibold leading-snug text-tinta">{c.titulo}</p>
-            {c.entidad && <p className="mt-1 text-[15px]">{c.entidad}</p>}
-          </div>
         </li>
       ))}
     </ul>

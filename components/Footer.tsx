@@ -97,7 +97,17 @@ export default async function Footer({ config: c }: { config: Configuracion }) {
           <p>
             © {c.nombre}. La información de este sitio es orientativa y no reemplaza la consulta médica.
           </p>
-          <p>Sitio por Oliva Digital</p>
+          <p>
+            Sitio por{" "}
+            <a
+              href="https://www.instagram.com/olivadigitalmedia"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline-offset-4 hover:underline"
+            >
+              Oliva Digital
+            </a>
+          </p>
         </div>
       </div>
     </footer>

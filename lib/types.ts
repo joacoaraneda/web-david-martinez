@@ -31,6 +31,16 @@ export type Slide = {
 
 export type Estadistica = { numero: string; etiqueta: string };
 
+/** Nota de prensa sobre el doctor */
+export type Nota = {
+  titulo: string;
+  medio?: string | null;
+  fecha?: string | null;
+  resumen?: string | null;
+  link?: string | null;
+  imagen: Imagen;
+};
+
 export type Inicio = {
   slides: Slide[];
   introTitulo: string;
@@ -38,6 +48,7 @@ export type Inicio = {
   estadisticas: Estadistica[];
   /** Renglón grande debajo de los números. Ej: «17 años de experiencia» */
   destacado?: string | null;
+  notas: Nota[];
   ctaTitulo: string;
   ctaTexto?: string | null;
 };

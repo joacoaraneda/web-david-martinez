@@ -73,6 +73,17 @@ export const sampleInicio: Inicio = {
     { numero: "+4", etiqueta: "Congresos como disertante" },
   ],
   destacado: "30 años de experiencia",
+  notas: [
+    {
+      titulo: "Neuquén realizó la primera cirugía de cerebro con una paciente despierta de la Patagonia",
+      medio: "LM Neuquén",
+      fecha: "Mayo 2020",
+      resumen:
+        "En la Clínica San Agustín se extirpó un tumor cerebral mientras la paciente permanecía despierta, una técnica que permite cuidar en tiempo real las zonas del habla y el movimiento. El Dr. David Martínez formó parte del equipo de neurocirugía.",
+      link: "https://www.lmneuquen.com/video-neuquen-realizo-la-primera-cirugia-cerebro-una-paciente-despierta-la-patagonia-n706441",
+      imagen: { url: "/fotos/dr-martinez-operando.jpg", alt: "El Dr. Martínez durante una cirugía" },
+    },
+  ],
   ctaTitulo: "¿Necesitás una consulta?",
   ctaTexto: "Escribinos por WhatsApp y te respondemos a la brevedad para coordinar tu turno.",
 };

@@ -67,6 +67,7 @@ export const inicio = defineType({
   groups: [
     { name: "slider", title: "Fotos principales", default: true },
     { name: "textos", title: "Textos" },
+    { name: "prensa", title: "En los medios" },
   ],
   fields: [
     defineField({
@@ -137,6 +138,38 @@ export const inicio = defineType({
       description: "Un renglón en letra grande. Ej: «17 años de experiencia». Si lo deja vacío, no se muestra.",
       type: "string",
       group: "textos",
+    }),
+    defineField({
+      name: "notas",
+      title: "Notas en los medios",
+      description: "Noticias o entrevistas sobre el doctor. Aparecen en el inicio, debajo de la frase destacada. Arrastrá para cambiar el orden.",
+      type: "array",
+      group: "prensa",
+      of: [
+        defineArrayMember({
+          type: "object",
+          name: "nota",
+          fields: [
+            defineField({
+              name: "titulo",
+              title: "Título de la nota",
+              type: "string",
+              validation: (r) => r.required().error("Este campo es obligatorio"),
+            }),
+            defineField({ name: "medio", title: "Diario o medio", description: "Ej: «LM Neuquén».", type: "string" }),
+            defineField({ name: "fecha", title: "Fecha", description: "Ej: «Mayo 2020».", type: "string" }),
+            defineField({ name: "resumen", title: "Resumen corto", type: "text", rows: 3 }),
+            defineField({
+              name: "link",
+              title: "Link a la nota",
+              type: "url",
+              validation: (r) => r.uri({ scheme: ["http", "https"] }),
+            }),
+            imagen("imagen", "Foto (opcional)"),
+          ],
+          preview: { select: { title: "titulo", subtitle: "medio", media: "imagen" } },
+        }),
+      ],
     }),
     defineField({ name: "ctaTitulo", title: "Título del recuadro azul final", type: "string", group: "textos" }),
     defineField({ name: "ctaTexto", title: "Texto del recuadro azul final", type: "text", rows: 2, group: "textos" }),

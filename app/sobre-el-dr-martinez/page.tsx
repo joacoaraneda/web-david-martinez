@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Certificados, Formacion, LugaresTrabajo, Matriculas } from "@/components/Credenciales";
+import { Formacion, LugaresTrabajo, Matriculas } from "@/components/Credenciales";
+import { CarruselCertificados } from "@/components/CarruselCertificados";
 import { BotonContorno, Etiqueta, Parrafos, Titulo } from "@/components/ui";
 import { getConfiguracion, getSobreMi } from "@/lib/content";
 import { imgUrl, youtubeEmbed } from "@/lib/sanity";
@@ -113,7 +114,7 @@ export default async function SobreMiPagina() {
             <Etiqueta>Credenciales</Etiqueta>
             <Titulo className="mt-6">Certificaciones y títulos</Titulo>
             <div className="mt-12">
-              <Certificados certificados={s.certificados} />
+              <CarruselCertificados certificados={s.certificados} />
             </div>
           </div>
         </section>
