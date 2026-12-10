@@ -179,7 +179,7 @@ export const sampleEspecialidades: Especialidades = {
       nombre: "Columna vertebral",
       descripcion:
         "Cirugía de la columna cervical, dorsal y lumbar: hernias de disco, estrechez del canal, inestabilidad y fracturas, incluidas las artrodesis (fijaciones) y sus revisiones.",
-      imagen: u("photo-1631563019676-dade0dbdb8fc", "Resonancia magnética"),
+      imagen: { url: "/fotos/especialidad-columna.jpg", alt: "Radiografía de perfil de la columna cervical" },
       patologias: [
         "Hernia de disco cervical y lumbar",
         "Canal lumbar estrecho",
