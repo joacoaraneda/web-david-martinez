@@ -210,7 +210,7 @@ export const sampleEspecialidades: Especialidades = {
     {
       nombre: "Malformación de Chiari y unión cráneo-cervical",
       descripcion: "Tratamiento quirúrgico de la zona donde el cráneo se une con la columna cervical.",
-      imagen: u("photo-1725399633864-ae5493e9f1bb", "Dibujo anatómico del cerebro"),
+      imagen: { url: "/fotos/especialidad-chiari.jpg", alt: "Resonancia magnética de la unión cráneo-cervical y la médula cervical" },
       patologias: [
         "Síndrome de Chiari (descompresión de fosa posterior)",
         "Inestabilidad C1-C2",
