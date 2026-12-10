@@ -230,7 +230,7 @@ export const sampleEspecialidades: Especialidades = {
     {
       nombre: "Neuralgia del trigémino y hemiespasmo facial",
       descripcion: "Cirugía para el dolor facial intenso y los espasmos involuntarios de la cara.",
-      imagen: u("photo-1711409664431-4e7914ac2370", "Modelo tridimensional de un cerebro humano"),
+      imagen: { url: "/fotos/especialidad-trigemino.jpg", alt: "Ilustración anatómica del nervio trigémino y sus ramas en la cara" },
       patologias: ["Neuralgia del trigémino", "Hemiespasmo facial"],
     },
     {
