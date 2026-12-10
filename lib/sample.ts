@@ -204,7 +204,7 @@ export const sampleEspecialidades: Especialidades = {
     {
       nombre: "Tumores de la médula espinal",
       descripcion: "Cirugía de los tumores que crecen dentro o alrededor de la médula espinal y en la columna.",
-      imagen: u("photo-1559757148-5c350d0d3c56", "Representación del sistema nervioso"),
+      imagen: { url: "/fotos/especialidad-tumores-medula.jpg", alt: "Resonancia magnética de columna lumbar con un tumor de la médula espinal" },
       patologias: ["Tumores medulares", "Tumores extramedulares espinales", "Metástasis en la columna"],
     },
     {
