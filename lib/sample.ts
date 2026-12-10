@@ -192,7 +192,7 @@ export const sampleEspecialidades: Especialidades = {
     {
       nombre: "Tumores cerebrales",
       descripcion: "Cirugía de tumores del cerebro, de la fosa posterior y de la base del cráneo.",
-      imagen: u("photo-1711409645921-ef3db0501f96", "Modelo de cerebro humano"),
+      imagen: { url: "/fotos/especialidad-tumores-cerebrales-v2.jpg", alt: "Resonancia magnética de cerebro con un tumor" },
       patologias: [
         "Tumores cerebrales y metástasis",
         "Tumores de fosa posterior y del ángulo pontocerebeloso",
