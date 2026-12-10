@@ -192,7 +192,7 @@ export const sampleEspecialidades: Especialidades = {
     {
       nombre: "Tumores cerebrales",
       descripcion: "Cirugía de tumores del cerebro, de la fosa posterior y de la base del cráneo.",
-      imagen: { url: "/fotos/especialidad-tumores-cerebrales-v2.jpg", alt: "Resonancia magnética de cerebro con un tumor" },
+      imagen: { url: "/fotos/especialidad-tumores-cerebrales-v3.jpg", alt: "Resonancias magnéticas de cerebro con tumores en distintas secuencias" },
       patologias: [
         "Tumores cerebrales y metástasis",
         "Tumores de fosa posterior y del ángulo pontocerebeloso",
