@@ -220,7 +220,7 @@ export const sampleEspecialidades: Especialidades = {
     {
       nombre: "Base de cráneo y fístulas de líquido cefalorraquídeo",
       descripcion: "Reparación de pérdidas de líquido cefalorraquídeo y reconstrucción de la base del cráneo.",
-      imagen: u("photo-1763198302194-86616d1cc75a", "Radiografía de cráneo y cuello"),
+      imagen: { url: "/fotos/especialidad-base-craneo.jpg", alt: "Tomografía coronal de la base de cráneo y los senos paranasales" },
       patologias: [
         "Fístulas de líquido cefalorraquídeo",
         "Reconstrucción de la base de cráneo anterior",
