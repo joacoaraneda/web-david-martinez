@@ -236,7 +236,7 @@ export const sampleEspecialidades: Especialidades = {
     {
       nombre: "Hidrocefalia y otras patologías cerebrales",
       descripcion: "Tratamiento de la acumulación de líquido en el cerebro y de otras lesiones que requieren cirugía.",
-      imagen: u("photo-1711409645921-ef3db0501f96", "Modelo de cerebro humano"),
+      imagen: { url: "/fotos/especialidad-hidrocefalia.jpg", alt: "Tomografía de cerebro con ventrículos dilatados por hidrocefalia" },
       patologias: [
         "Hidrocefalia (válvulas y drenajes)",
         "Cavernomas",
