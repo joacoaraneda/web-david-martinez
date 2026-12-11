@@ -61,34 +61,47 @@ export default async function ContactoPagina() {
               <h2 className="mt-14 text-sm font-semibold uppercase tracking-[0.14em] text-azul">Lugares de atención</h2>
               <ul className="mt-6 space-y-4">
                 {contacto.sedes.map((s) => (
-                  <li key={s.nombre} className="rounded-2xl border border-linea p-6">
-                    <p className="text-lg font-semibold text-tinta">{s.nombre}</p>
-                    <p className="mt-3 flex gap-3">
-                      <Ubicacion className="mt-0.5 size-5 shrink-0 text-azul" />
-                      {s.direccion}
-                    </p>
-                    {s.horarios && (
-                      <p className="mt-2 flex gap-3">
-                        <Reloj className="mt-0.5 size-5 shrink-0 text-azul" />
-                        {s.horarios}
+                  <li
+                    key={s.nombre}
+                    className="grid overflow-hidden rounded-2xl border border-linea sm:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]"
+                  >
+                    <div className="p-6">
+                      <p className="text-lg font-semibold text-tinta">{s.nombre}</p>
+                      <p className="mt-3 flex gap-3">
+                        <Ubicacion className="mt-0.5 size-5 shrink-0 text-azul" />
+                        {s.direccion}
                       </p>
-                    )}
-                    {s.telefono && (
-                      <p className="mt-2 flex gap-3">
-                        <Telefono className="mt-0.5 size-5 shrink-0 text-azul" />
-                        {s.telefono}
-                      </p>
-                    )}
-                    {s.mapaUrl && (
-                      <a
-                        href={s.mapaUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="mt-4 inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-azul hover:underline"
-                      >
-                        Cómo llegar <Flecha className="size-4" />
-                      </a>
-                    )}
+                      {s.horarios && (
+                        <p className="mt-2 flex gap-3">
+                          <Reloj className="mt-0.5 size-5 shrink-0 text-azul" />
+                          {s.horarios}
+                        </p>
+                      )}
+                      {s.telefono && (
+                        <p className="mt-2 flex gap-3">
+                          <Telefono className="mt-0.5 size-5 shrink-0 text-azul" />
+                          {s.telefono}
+                        </p>
+                      )}
+                      {s.mapaUrl && (
+                        <a
+                          href={s.mapaUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="mt-4 inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-azul hover:underline"
+                        >
+                          Cómo llegar <Flecha className="size-4" />
+                        </a>
+                      )}
+                    </div>
+                    {/* Mapa de la dirección: ocupa el resto de la tarjeta */}
+                    <iframe
+                      title={`Mapa: ${s.nombre}, ${s.direccion}`}
+                      src={`https://maps.google.com/maps?q=${encodeURIComponent(s.direccion)}&z=16&output=embed`}
+                      loading="lazy"
+                      referrerPolicy="no-referrer-when-downgrade"
+                      className="h-56 w-full border-0 border-t border-linea sm:h-full sm:min-h-60 sm:border-l sm:border-t-0"
+                    />
                   </li>
                 ))}
               </ul>
