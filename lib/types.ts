@@ -64,6 +64,8 @@ export type SobreMi = {
   titulo: string;
   resumen: string;
   biografia: string;
+  /** Foto que va debajo del texto de la trayectoria */
+  fotoTrayectoria?: Imagen;
   video?: string | null; // link de YouTube
   formacion: Formacion[];
   congresos: Congreso[];

@@ -51,7 +51,7 @@ export function getInicio(): Promise<Inicio> {
 export function getSobreMi(): Promise<SobreMi> {
   return load(
     `*[_id == "sobreMi"][0]{
-      ${img("foto")}, titulo, resumen, biografia, video,
+      ${img("foto")}, titulo, resumen, biografia, ${img("fotoTrayectoria")}, video,
       "formacion": coalesce(formacion[]{periodo, titulo, institucion}, []),
       "congresos": coalesce(congresos[]{anio, evento, lugar, detalle}, []),
       "certificados": coalesce(certificados[]{titulo, entidad, anio, ${img("imagen")}}, []),

@@ -40,6 +40,7 @@ const docs = [
     _type: "sobreMi",
     ...s.sampleSobreMi,
     foto: img(s.sampleSobreMi.foto),
+    fotoTrayectoria: img(s.sampleSobreMi.fotoTrayectoria),
     formacion: items(s.sampleSobreMi.formacion, "item"),
     congresos: items(s.sampleSobreMi.congresos, "congreso"),
     certificados: items(s.sampleSobreMi.certificados, "certificado", (x) => ({ ...x, imagen: img(x.imagen) })),

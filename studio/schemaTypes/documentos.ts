@@ -207,6 +207,7 @@ export const sobreMi = defineType({
       rows: 14,
       group: "presentacion",
     }),
+    { ...imagen("fotoTrayectoria", "Foto debajo de la trayectoria", "Foto vertical del doctor que aparece después del texto de la trayectoria."), group: "presentacion" },
     defineField({
       name: "video",
       title: "Video de YouTube (opcional)",

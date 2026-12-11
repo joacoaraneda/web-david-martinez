@@ -53,6 +53,18 @@ export default async function SobreMiPagina() {
           <div className="mt-8 space-y-5 text-lg leading-relaxed">
             <Parrafos texto={s.biografia} />
           </div>
+          {s.fotoTrayectoria?.url && (
+            <div className="relative mt-12 aspect-[4/5] max-w-md overflow-hidden rounded-2xl bg-gris">
+              <Image
+                src={imgUrl(s.fotoTrayectoria.url, 1000)}
+                alt={s.fotoTrayectoria.alt || c.nombre}
+                fill
+                sizes="(min-width: 1024px) 28rem, 100vw"
+                quality={90}
+                className="object-cover"
+              />
+            </div>
+          )}
         </div>
         {s.formacion.length > 0 && (
           <div>
