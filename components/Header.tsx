@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { WhatsApp } from "./icons";
+import { Logo } from "./Logo";
 import { NAV } from "@/lib/nav";
 
 
@@ -24,14 +25,8 @@ export default function Header({
   return (
     <header className="sticky top-0 z-40 bg-white">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-10">
-        <Link href="/" className="group flex items-center gap-3" aria-label={`${nombre}, inicio`}>
-          <span className="grid size-11 place-items-center rounded-full bg-azul text-lg font-semibold text-white">
-            {iniciales(nombre)}
-          </span>
-          <span className="leading-tight">
-            <span className="block text-[17px] font-semibold text-tinta">{nombre}</span>
-            <span className="block text-xs uppercase tracking-[0.18em] text-azul">{especialidad}</span>
-          </span>
+        <Link href="/" className="group flex items-center" aria-label={`${nombre}, inicio`}>
+          <Logo nombre={nombre} especialidad={especialidad} />
         </Link>
 
         <nav className="hidden items-center gap-7 xl:flex" aria-label="Principal">
@@ -107,9 +102,4 @@ export default function Header({
       )}
     </header>
   );
-}
-
-function iniciales(nombre: string) {
-  const partes = nombre.replace(/^(dr|dra)\.?\s+/i, "").split(/\s+/);
-  return (partes[0]?.[0] ?? "") + (partes[partes.length - 1]?.[0] ?? "");
 }

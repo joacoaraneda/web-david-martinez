@@ -2,6 +2,7 @@ import Link from "next/link";
 import { getContacto, whatsappLink } from "@/lib/content";
 import type { Configuracion } from "@/lib/types";
 import { NAV } from "@/lib/nav";
+import { Logo } from "./Logo";
 import { Instagram, Linkedin, Mail, Telefono, Ubicacion, WhatsApp, Youtube } from "./icons";
 
 export default async function Footer({ config: c }: { config: Configuracion }) {
@@ -16,8 +17,7 @@ export default async function Footer({ config: c }: { config: Configuracion }) {
     <footer className="bg-azul-oscuro text-white/80">
       <div className="mx-auto grid max-w-7xl gap-12 px-4 py-16 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-10">
         <div className="lg:col-span-1">
-          <p className="text-xl font-semibold text-white">{c.nombre}</p>
-          <p className="mt-1 text-sm uppercase tracking-[0.18em] text-celeste">{c.especialidad}</p>
+          <Logo nombre={c.nombre} especialidad={c.especialidad} claro tamano="grande" />
           {c.matriculas.length > 0 && (
             <p className="mt-4 text-sm">{c.matriculas.map((m) => `${m.tipo} ${m.numero}`).join(" · ")}</p>
           )}
