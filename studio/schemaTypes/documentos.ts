@@ -296,6 +296,12 @@ export const sobreMi = defineType({
             defineField({ name: "nombre", title: "Nombre del lugar", type: "string" }),
             defineField({ name: "cargo", title: "Cargo / función", type: "string" }),
             defineField({ name: "ciudad", title: "Zona o ciudad", type: "string" }),
+            defineField({
+              name: "direccion",
+              title: "Dirección",
+              description: "Calle y número, ciudad. Se usa para mostrar el mapa.",
+              type: "string",
+            }),
             imagen("logo", "Logo (opcional)"),
           ],
           preview: { select: { title: "nombre", subtitle: "cargo", media: "logo" } },

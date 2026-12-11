@@ -55,7 +55,7 @@ export function getSobreMi(): Promise<SobreMi> {
       "formacion": coalesce(formacion[]{periodo, titulo, institucion}, []),
       "congresos": coalesce(congresos[]{anio, evento, lugar, detalle}, []),
       "certificados": coalesce(certificados[]{titulo, entidad, anio, ${img("imagen")}}, []),
-      "lugares": coalesce(lugares[]{nombre, cargo, ciudad, ${img("logo")}}, []),
+      "lugares": coalesce(lugares[]{nombre, cargo, ciudad, direccion, ${img("logo")}}, []),
       "sociedades": coalesce(sociedades, [])
     }`,
     sample.sampleSobreMi,

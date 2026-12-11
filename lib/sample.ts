@@ -179,7 +179,9 @@ Fui disertante en congresos y jornadas en Argentina, Chile y Estambul (Turquía)
       imagen: null,
     },
   ],
-  lugares: [{ nombre: "Clínica San Agustín", cargo: null, ciudad: "Neuquén", logo: null }],
+  lugares: [
+    { nombre: "Clínica San Agustín", cargo: null, ciudad: "Neuquén", direccion: "Tte. Candelaria 45, Neuquén", logo: null },
+  ],
   sociedades: ["Grupo Latinoamericano de Estudios en Neuroendoscopía (GLEN)"],
 };
 
