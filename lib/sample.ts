@@ -173,10 +173,58 @@ Fui disertante en congresos y jornadas en Argentina, Chile y Estambul (Turquía)
   ],
   certificados: [
     {
-      titulo: "Especialista en Neurocirugía",
-      entidad: "Ministerio de Salud de la Provincia del Neuquén (reválida de la especialidad)",
+      titulo: "Disertante en el Congreso Internacional de Neuroendoscopía y Neurocirugía Mínimamente Invasiva",
+      entidad: "IFNE + GLEN · Buenos Aires",
+      anio: "2026",
+      imagen: { url: "/fotos/certificado-ifne-glen-2026.jpg", alt: "Certificado de participación como disertante en el congreso IFNE + GLEN 2026" },
+    },
+    {
+      titulo: "AO Spine Masters Course: Fixing the unfixable, expert challenges in spinal trauma",
+      entidad: "AO Spine · Santiago de Chile",
+      anio: "2026",
+      imagen: { url: "/fotos/certificado-ao-spine-chile-2026.jpg", alt: "Certificado del AO Spine Masters Course en Santiago de Chile, 2026" },
+    },
+    {
+      titulo: "Miembro del Grupo Latinoamericano de Estudios en Neuroendoscopía",
+      entidad: "GLEN · Buenos Aires",
+      anio: "2026",
+      imagen: { url: "/fotos/certificado-glen-membresia-2026.jpg", alt: "Certificado de membresía del GLEN, 2026" },
+    },
+    {
+      titulo: "1st Congress of Yaşargil Microneurosurgery Academy",
+      entidad: "Yaşargil Microneurosurgery Academy · Estambul, Turquía",
+      anio: "2024",
+      imagen: { url: "/fotos/certificado-yasargil-estambul-2024.jpg", alt: "Certificado del 1st Congress of Yaşargil Microneurosurgery Academy, Estambul 2024" },
+    },
+    {
+      titulo: "Disertante en el 49° Congreso Argentino de Neurocirugía: tumores extramedulares espinales",
+      entidad: "Asociación Argentina de Neurocirugía · Buenos Aires",
+      anio: "2024",
+      imagen: { url: "/fotos/certificado-congreso-argentino-neurocirugia-2024.jpg", alt: "Certificado de disertante en el 49° Congreso Argentino de Neurocirugía, 2024" },
+    },
+    {
+      titulo: "AO Spine Pan Iberian Masters Level Specimen Course: Complex Spine Surgery",
+      entidad: "AO Spine · Madrid, España",
+      anio: "2023",
+      imagen: { url: "/fotos/certificado-ao-spine-madrid-2023.jpg", alt: "Certificado del AO Spine Pan Iberian Masters Level Specimen Course, Madrid 2023" },
+    },
+    {
+      titulo: "Copenhagen Skull Base Course",
+      entidad: "Copenhagen NeuroSurgery · Copenhague, Dinamarca",
       anio: "2022",
-      imagen: null,
+      imagen: { url: "/fotos/certificado-copenhagen-skull-base-2022.jpg", alt: "Certificado de asistencia al Copenhagen Skull Base Course 2022" },
+    },
+    {
+      titulo: "XXIII Congreso de la Sociedad Argentina de Patología de Columna Vertebral",
+      entidad: "SAPCV · Buenos Aires",
+      anio: "2022",
+      imagen: { url: "/fotos/certificado-sapcv-columna-2022.jpg", alt: "Certificado del XXIII Congreso de la Sociedad Argentina de Patología de Columna Vertebral, 2022" },
+    },
+    {
+      titulo: "Skull Base and Aneurysms Rhoton Course: Microsurgical Approaches",
+      entidad: "Mayo Clinic · Jacksonville, Estados Unidos",
+      anio: "2019",
+      imagen: { url: "/fotos/certificado-mayo-clinic-rhoton-2019.jpg", alt: "Constancia de asistencia al Rhoton Course de Mayo Clinic, 2019" },
     },
   ],
   lugares: [
