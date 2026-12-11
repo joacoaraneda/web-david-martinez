@@ -24,12 +24,11 @@ export default async function Inicio() {
     getSobreMi(),
     getPreguntas(),
   ]);
-  const matriculasTexto = c.matriculas.map((m) => `${m.tipo} ${m.numero}`).join(" · ");
   const imagenEsp = esp.items.find((e) => e.imagen?.url)?.imagen;
 
   return (
     <>
-      <HeroSlider slides={inicio.slides} especialidad={c.especialidad} matriculas={matriculasTexto || c.nombre} />
+      <HeroSlider slides={inicio.slides} />
 
       {/* Presentación */}
       <section className="mx-auto grid max-w-7xl gap-10 px-4 py-20 sm:px-6 lg:grid-cols-2 lg:gap-20 lg:px-10 lg:py-28">

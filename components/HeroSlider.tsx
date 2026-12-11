@@ -8,15 +8,7 @@ import type { Slide } from "@/lib/types";
 
 const INTERVALO = 7000;
 
-export default function HeroSlider({
-  slides,
-  especialidad,
-  matriculas,
-}: {
-  slides: Slide[];
-  especialidad: string;
-  matriculas: string;
-}) {
+export default function HeroSlider({ slides }: { slides: Slide[] }) {
   const [actual, setActual] = useState(0);
   const [pausado, setPausado] = useState(false);
   const total = slides.length;
@@ -103,13 +95,6 @@ export default function HeroSlider({
           </div>
         );
       })}
-
-      {/* Tarjeta fija abajo a la izquierda (referencia Dr. Campero) */}
-      <div className="absolute bottom-0 left-0 z-10 hidden max-w-md rounded-tr-[2.5rem] bg-naranja/75 px-8 py-7 text-white backdrop-blur md:block lg:left-[max(0px,calc((100vw-80rem)/2))]">
-        <p className="text-sm font-semibold uppercase tracking-[0.18em]">{especialidad}</p>
-        <span className="my-4 block h-px w-full bg-white/40" aria-hidden />
-        <p className="text-[15px] text-white/90">{matriculas}</p>
-      </div>
 
       {total > 1 && (
         <div className="absolute bottom-8 right-4 z-10 flex items-center gap-3 sm:right-6 lg:right-10">
