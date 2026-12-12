@@ -14,6 +14,7 @@ import {
   whatsappLink,
 } from "@/lib/content";
 import { imgUrl } from "@/lib/sanity";
+import { Contador } from "@/components/Contador";
 import { slug } from "@/lib/slug";
 
 export default async function Inicio() {
@@ -52,7 +53,7 @@ export default async function Inicio() {
             {inicio.estadisticas.map((e) => (
               <div key={e.etiqueta} className="text-center">
                 <dt className="sr-only">{e.etiqueta}</dt>
-                <dd className="text-5xl font-light text-tinta sm:text-6xl">{e.numero}</dd>
+                <dd className="text-5xl font-light text-tinta sm:text-6xl"><Contador valor={e.numero} /></dd>
                 <dd className="mt-3 text-sm uppercase tracking-wide">{e.etiqueta}</dd>
               </div>
             ))}
